@@ -6,6 +6,8 @@
 
 - [ ] Download ook de 2 afbeeldingen die je nodig zult hebben. [forward](Forward.jpg) & [mail](Iphone-Mail.jpg)
 
+- [ ] Download ook de modeloplossing om te vergelijken. [oplossing!](Herhalingsoefening_zakelijke-e-mailetiquette_OPL.pdf)
+      
 - [ ] bewaar alles in jouw mapje op **OneDrive**.
   
 - [ ] Zet de marges op 2cm
