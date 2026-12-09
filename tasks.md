@@ -2,6 +2,12 @@
 
 ## Samen
 
+- [ ] Download het document [‘Herhalingsoefening_zakelijke e-mailetiquette’](Herhalingsoefening_zakelijke-e-mailetiquette_blanco.docx) en open het direct.
+
+- [ ] Download ook de 2 afbeeldingen die je nodig zult hebben. [forward](Forward.jpg) & [mail](Iphone-Mail.jpg)
+
+- [ ] bewaar alles in jouw mapje op **OneDrive**.
+  
 - [ ] Zet de marges op 2cm
 
 - [ ] Voeg in de **voettekst** onderaan rechts het **paginanummer** in (opgelet, nummer moet automatisch aanpassen op de volgende pagina).
@@ -17,12 +23,6 @@
 ## Opdracht
 
 Via deze herhalingsoefening kan je de vaardigheden van de onderdelen ‘basishandelingen’, ‘stijlen’, ‘opsommingen en nummering’, ‘afbeeldingen’ en ‘tabellen’ nogmaals grondig inoefenen. Naast het blanco tekstbestand, kan je ook het eindresultaat raadplegen in een pdf-versie.
-
-- [ ] Download het document ‘Herhalingsoefening_zakelijke e-mailetiquette’.
-
-- [ ] Download ook de 2 afbeeldingen die je nodig zult hebben.
-
-- [ ] bewaar het in jouw mapje op **OneDrive**.
 
 - [ ] Koppel de **rode titels** aan **Kop 1**.
 
